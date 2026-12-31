@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Vom Builder erzeugte Serverordner
+fox/
+fox-*/
+*.jar
+*.jar.part
+
+.DS_Store
